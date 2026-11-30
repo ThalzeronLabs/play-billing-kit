@@ -6,6 +6,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and 
 
 ## [Unreleased]
 
+## [0.3.0] - 2026-11-30
+
 ### Added
 - `OneTimeOffer.discountPercent` for showing rounded-down discount badges on one-time offers. Thanks to
   [@jay23606](https://github.com/jay23606) (#14).
@@ -88,7 +90,8 @@ First public release.
   soon as the new purchase arrives, and the state is re-synced with `queryPurchasesAsync`.
 - `kotlinx-coroutines-core` is now an `api` dependency, since `StateFlow`/`Flow` are part of the public API.
 
-[Unreleased]: https://github.com/ThalzeronLabs/play-billing-kit/compare/v0.2.1...HEAD
+[Unreleased]: https://github.com/ThalzeronLabs/play-billing-kit/compare/v0.3.0...HEAD
+[0.3.0]: https://github.com/ThalzeronLabs/play-billing-kit/compare/v0.2.1...v0.3.0
 [0.2.1]: https://github.com/ThalzeronLabs/play-billing-kit/compare/v0.2.0...v0.2.1
 [0.2.0]: https://github.com/ThalzeronLabs/play-billing-kit/compare/v0.1.0...v0.2.0
 [0.1.0]: https://github.com/ThalzeronLabs/play-billing-kit/releases/tag/v0.1.0
