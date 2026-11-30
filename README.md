@@ -27,8 +27,8 @@ dependencyResolutionManagement {
 **2. Add the dependency** in your app's `build.gradle.kts`:
 
 ```kotlin
-implementation("com.github.ThalzeronLabs.play-billing-kit:play-billing-kit:v0.2.1")
-implementation("com.github.ThalzeronLabs.play-billing-kit:play-billing-kit-compose:v0.2.1")   // optional: ready-made paywall components
+implementation("com.github.ThalzeronLabs.play-billing-kit:play-billing-kit:v0.3.0")
+implementation("com.github.ThalzeronLabs.play-billing-kit:play-billing-kit-compose:v0.3.0")   // optional: ready-made paywall components
 ```
 
 It brings Google Play Billing Library 8.3.0 and the `BILLING` permission with it.

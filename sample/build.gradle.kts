@@ -12,7 +12,7 @@ android {
         minSdk = 23
         targetSdk = 37
         versionCode = 3
-        versionName = "0.2.1"
+        versionName = "0.3.0"
     }
 
     buildFeatures {
@@ -31,8 +31,8 @@ android {
 
 dependencies {
     // In your app these are:
-    //   implementation("com.github.ThalzeronLabs.play-billing-kit:play-billing-kit:v0.2.1")
-    //   implementation("com.github.ThalzeronLabs.play-billing-kit:play-billing-kit-compose:v0.2.1") // optional
+    //   implementation("com.github.ThalzeronLabs.play-billing-kit:play-billing-kit:v0.3.0")
+    //   implementation("com.github.ThalzeronLabs.play-billing-kit:play-billing-kit-compose:v0.3.0") // optional
     implementation(project(":billing"))
     implementation(project(":billing-compose"))
 
