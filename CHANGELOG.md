@@ -6,6 +6,9 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and 
 
 ## [Unreleased]
 
+### Changed
+- Extract Play Billing response-code mapping into a JVM-testable function and cover every response code without changing existing status behavior.
+
 ## [0.3.0] - 2026-11-30
 
 ### Added

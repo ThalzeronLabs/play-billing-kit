@@ -4,7 +4,6 @@ import android.app.Activity
 import android.content.Context
 import com.android.billingclient.api.AcknowledgePurchaseParams
 import com.android.billingclient.api.BillingClient
-import com.android.billingclient.api.BillingClient.BillingResponseCode
 import com.android.billingclient.api.BillingClient.ProductType
 import com.android.billingclient.api.BillingClientStateListener
 import com.android.billingclient.api.BillingFlowParams
@@ -174,20 +173,7 @@ class PlayBillingGateway(context: Context) : BillingGateway {
 
     override fun disconnect() = client.endConnection()
 
-    private fun BillingResult.status(): BillingStatus = when (responseCode) {
-        BillingResponseCode.OK -> BillingStatus.OK
-        BillingResponseCode.USER_CANCELED -> BillingStatus.USER_CANCELED
-        BillingResponseCode.ITEM_ALREADY_OWNED -> BillingStatus.ITEM_ALREADY_OWNED
-        BillingResponseCode.ITEM_NOT_OWNED -> BillingStatus.ITEM_NOT_OWNED
-        BillingResponseCode.ITEM_UNAVAILABLE -> BillingStatus.ITEM_UNAVAILABLE
-        BillingResponseCode.SERVICE_UNAVAILABLE -> BillingStatus.SERVICE_UNAVAILABLE
-        BillingResponseCode.SERVICE_DISCONNECTED -> BillingStatus.SERVICE_DISCONNECTED
-        BillingResponseCode.BILLING_UNAVAILABLE -> BillingStatus.BILLING_UNAVAILABLE
-        BillingResponseCode.NETWORK_ERROR -> BillingStatus.NETWORK_ERROR
-        BillingResponseCode.DEVELOPER_ERROR -> BillingStatus.DEVELOPER_ERROR
-        BillingResponseCode.FEATURE_NOT_SUPPORTED -> BillingStatus.FEATURE_NOT_SUPPORTED
-        else -> BillingStatus.ERROR
-    }
+    private fun BillingResult.status(): BillingStatus = billingStatusOf(responseCode)
 
 
     private fun ProductDetails.toProduct() = SubscriptionProduct(
